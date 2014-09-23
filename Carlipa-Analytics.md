@@ -13,7 +13,7 @@
 analytics.initialize({
   endpoint: 'https://analytics.carlipa-online.com/{{ CLIENT_ID }}',
   exclude: /\.carlipa-online.com/,
-  // debug: true, // during dev only
+  // debug: true, // be verbose, dev only
   trackingId: 'oa-{{ APP_ID }}-v1'
 });
 ```
