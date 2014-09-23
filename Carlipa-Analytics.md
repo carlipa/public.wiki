@@ -61,8 +61,9 @@ analytics.track('Session Stop', {item: '{{ PAGE_ID }}', label: '{{ PAGE_TITLE }}
 analytics.track('Session Time', {type: 'timing', value: +new Date - sessionStartTime});
 ```
 
-  - Track some other custom event
+  - Track some other custom events
 
 ```js
+analytics.track('Page View', {item: '{{ PAGE_ID }}', label: '{{ PAGE_TITLE }}'});
 analytics.track('Product View', {item: '{{ PRODUCT_ID }}', label: '{{ PRODUCT_NAME }}'});
 ```
