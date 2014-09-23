@@ -1,9 +1,9 @@
 # Carlipa Analytics
 
-- Include the [library](https://raw.githubusercontent.com/carlipa/public/master/files/analytics.min.js) in your `index.html`. Only for iOS, you will also need to load [IndexedDBShim](https://raw.githubusercontent.com/axemclion/IndexedDBShim/master/dist/IndexedDBShim.min.js)
+- Include the [library](https://raw.githubusercontent.com/carlipa/public/master/files/analytics.min.js) in your `index.html`. For iOS, you will also need to load [IndexedDBShim](https://raw.githubusercontent.com/axemclion/IndexedDBShim/master/dist/IndexedDBShim.min.js)
 
 ```html
-<script src="scripts/libs/IndexedDBShim.min.js"></script>
+<script src="scripts/libs/IndexedDBShim.min.js"></script> <!-- iOS only -->
 <script src="scripts/libs/analytics.min.js"></script>
 ```
  
