@@ -1,4 +1,4 @@
-# Carlipa Analytics
+## Quickstart
 
 - Include the [library](https://raw.githubusercontent.com/carlipa/public/master/files/analytics.min.js) in your `index.html`. For iOS, you will also need to load [IndexedDBShim](https://raw.githubusercontent.com/axemclion/IndexedDBShim/master/dist/IndexedDBShim.min.js)
 
