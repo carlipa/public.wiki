@@ -57,12 +57,12 @@ analytics.track('Session Start');
 var sessionStartTime = +new Date;
 ...
 // Screensaver triggered due to inactivity, track dropout page
-analytics.track('Session Stop', {item: '{{ PAGE_ID }}', label: '{{ PAGE_TITLE }}');
+analytics.track('Session Stop', {item: '{{ PAGE_ID }}', label: '{{ PAGE_TITLE }}'});
 analytics.track('Session Time', {type: 'timing', value: +new Date - sessionStartTime});
 ```
 
   - Track some other custom event
 
 ```js
-analytics.track('Product View', {item: '{{ PRODUCT_ID }}', label: '{{ PRODUCT_NAME }}');
+analytics.track('Product View', {item: '{{ PRODUCT_ID }}', label: '{{ PRODUCT_NAME }}'});
 ```
