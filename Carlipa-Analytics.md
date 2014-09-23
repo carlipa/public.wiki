@@ -66,4 +66,5 @@ analytics.track('Session Time', {type: 'timing', value: +new Date - sessionStart
 ```js
 analytics.track('Page View', {item: '{{ PAGE_ID }}', label: '{{ PAGE_TITLE }}'});
 analytics.track('Product View', {item: '{{ PRODUCT_ID }}', label: '{{ PRODUCT_NAME }}'});
+analytics.track('Sensor Detection');
 ```
