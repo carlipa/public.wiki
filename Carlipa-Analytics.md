@@ -56,7 +56,7 @@ setInterval(function() {
 ```js
 // Someone clicked on a screensaver, track event + duration
 analytics.track('Session Start');
-var sessionStartTime = +new Date;
+var sessionStartTime = +new Date();
 ...
 // Screensaver triggered due to inactivity, track dropout page
 analytics.track('Session Stop', {item: '{{ PAGE_ID }}', label: '{{ PAGE_TITLE }}'});
