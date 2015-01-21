@@ -60,7 +60,7 @@ var sessionStartTime = +new Date();
 ...
 // Screensaver triggered due to inactivity, track dropout page
 analytics.track('Session Stop', {item: '{{ PAGE_ID }}', label: '{{ PAGE_TITLE }}'});
-analytics.track('Session Time', {type: 'timing', value: +new Date - sessionStartTime});
+analytics.track('Session Time', {type: 'timing', value: +new Date() - sessionStartTime});
 ```
 
   - Track some other custom events
